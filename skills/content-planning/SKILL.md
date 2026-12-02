@@ -1102,3 +1102,9 @@ Không được:
 ### Đo lường
 
 > Xây dựng measurement framework cho chiến dịch này theo Reach, Influence và Cost effectiveness. Không tự đặt số KPI nếu không có dữ liệu nền.
+
+---
+
+© 2026 Lê Tịnh Minh | www.brandcamp.asia | All rights reserved.
+
+Exclusive for authorized course participants. Do not share, redistribute, or reproduce without prior written permission.
